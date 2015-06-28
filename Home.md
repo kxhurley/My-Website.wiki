@@ -1,0 +1,1 @@
+Currently my website is a visual prototype with a few webpages with fixed CSS and Javascript properties. My plan is to have the website be responsive for all web browsers and devices.
